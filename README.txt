@@ -2,7 +2,7 @@ Benz usable items V2 | 1,594 inventory entries
 Source and image credit: Benz
 https://github.com/Benz-Developement-FiveM/benz-useableitemsV2/tree/2afcd01143c9305e7106636e1d70c8dc1b6a68ef
 
-Back up your inventory and database. Choose one option. Compare Item_List.csv with existing IDs before merging. Keep existing definitions and images for conflicts unless you intend to replace them. Lua snippets go inside the table before its closing brace. Do not replace the entire file.
+Back up your inventory and database. Choose one option. Keep existing definitions and images for conflicts unless you intend to replace them. Lua snippets go inside the table before its closing brace. Do not replace the entire file.
 
 QB-Core with qb-inventory
 Merge QB_Core.lua into QBShared.Items in qb-core/shared/items.lua. Copy the contents of images into qb-inventory/html/images.
